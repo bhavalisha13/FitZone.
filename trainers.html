@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FitZone — Trainers</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assetsstyle.css">
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><span class="logo-circle me-2">FZ</span>FitZone Studio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false"
+              aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="trainers.html">Trainers</a></li>
+          <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+          <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="py-5">
+    <div class="container">
+      <h1 class="mb-4">Our Trainers</h1>
+      <div class="row g-4">
+        <!-- Trainer 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1549576490-b0b4831ef60a?auto=format&fit=crop&w=800&q=60" class="card-img-top" alt="Trainer 1">
+            <div class="card-body">
+              <h5 class="card-title">Sri Shanggary</h5>
+              <p class="card-text small">Yoga & Mobility Specialist — 6 years experience. Certified RYT-200.</p>
+            </div>
+            <div class="card-footer bg-white d-flex justify-content-between">
+              <small class="text-muted">Yoga • Flexibility</small>
+              <a href="register.html" class="btn btn-sm btn-primary">Book Trial</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trainer 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="https://www.guardian.in/cdn/shop/articles/benefits-of-zumba.jpg?v=1712652853" class="card-img-top" alt="Trainer 2">
+            <div class="card-body">
+              <h5 class="card-title">Daniel Chong</h5>
+              <p class="card-text small">Group Fitness & Zumba Instructor — 4 years experience. Energetic and fun classes.</p>
+            </div>
+            <div class="card-footer bg-white d-flex justify-content-between">
+              <small class="text-muted">Zumba • Cardio</small>
+              <a href="register.html" class="btn btn-sm btn-primary">Book Trial</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trainer 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=800&q=60" class="card-img-top" alt="Trainer 3">
+            <div class="card-body">
+              <h5 class="card-title">Harshath Khan</h5>
+              <p class="card-text small">Strength & Conditioning Coach — 8 years experience. Focus on technique and results.</p>
+            </div>
+            <div class="card-footer bg-white d-flex justify-content-between">
+              <small class="text-muted">Strength • Personal Training</small>
+              <a href="register.html" class="btn btn-sm btn-primary">Book Trial</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="my-5">
+      <p class="small text-muted">All trainer photos used from Unsplash (royalty-free).</p>
+    </div>
+  </main>
+
+  <footer class="py-4 text-muted bg-white">
+    <div class="container d-md-flex justify-content-between align-items-center">
+      <div class="small">© <span id="year2"></span> FitZone Studio</div>
+      <div class="small">Credits: Unsplash images</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>document.getElementById('year2').textContent = new Date().getFullYear()</script>
+</body>
+</html>
